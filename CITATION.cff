@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "Please cite this release and credit the original data providers listed in NOTICE.md."
 type: software
-title: "Dubai’s bedroom rent gaps"
-abstract: "The gap between two and three bedrooms was AED 58,000 a year in Dubai’s latest new leases. That is more than twice the AED 25,000 gap between one and two bedrooms. Different locations, layouts and building ages enter each group. The difference compares citywide medians. A move within one building could cost a different amount. Reproducible tables and a standalone chart by Taza. The MIT licence covers code. See NOTICE.md for the separate terms for data and artwork."
+title: "How much does an extra bedroom cost in Dubai?"
+abstract: "A studio to a two-bedroom flat spanned AED 46,000 in median annual rent. The next step alone was AED 58,000. The gap between two and three bedrooms was AED 58,000 a year in Dubai’s latest new leases. That is more than twice the AED 25,000 gap between one and two bedrooms. Different locations, layouts and building ages enter each group. The difference compares citywide medians. A move within one building could cost a different amount. Code: MIT. Please see NOTICE.md for the separate terms for artwork and data."
 authors:
   - name: "Taza"
     website: "https://taza.ae/"
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-27"
 repository-code: "https://github.com/taza-ae/dubai-bedroom-rent-gap"
 url: "https://github.com/taza-ae/dubai-bedroom-rent-gap"

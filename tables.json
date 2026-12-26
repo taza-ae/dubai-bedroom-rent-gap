@@ -1,0 +1,55 @@
+[
+  {
+    "name": "bands",
+    "path": "analysis/bands.csv",
+    "rows": 18,
+    "columns": [
+      "end_year",
+      "smaller",
+      "larger",
+      "overlap_low_aed",
+      "overlap_high_aed",
+      "overlap_width_aed",
+      "separation_aed",
+      "median_gap_aed"
+    ],
+    "sha256": "66235bf635bf57724778a9959ba49f0cf222850fb348a2faedd89aceed959494",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-bedroom-rent-gap/main/analysis/bands.csv"
+  },
+  {
+    "name": "percentiles",
+    "path": "analysis/percentiles.csv",
+    "rows": 19,
+    "columns": [
+      "percentile",
+      "studio_aed",
+      "1br_aed",
+      "2br_aed",
+      "3br_aed",
+      "studio_to_1br_aed",
+      "studio_to_2br_aed",
+      "studio_to_3br_aed",
+      "1br_to_2br_aed",
+      "1br_to_3br_aed",
+      "2br_to_3br_aed"
+    ],
+    "sha256": "4a0652a72d04662bc82821c33b80e090b283aa1c3d3ffe1f5da28b7af71da760",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-bedroom-rent-gap/main/analysis/percentiles.csv"
+  },
+  {
+    "name": "sensitivity",
+    "path": "analysis/sensitivity.csv",
+    "rows": 8,
+    "columns": [
+      "selection",
+      "lease_lines",
+      "studio_to_1br_aed",
+      "1br_to_2br_aed",
+      "2br_to_3br_aed",
+      "last_step_multiple",
+      "final_step_minus_first_two_aed"
+    ],
+    "sha256": "7aa86154da2fbc53f080cc68a320753fd8e154593f9f2d5067814c7984f13fb9",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-bedroom-rent-gap/main/analysis/sensitivity.csv"
+  }
+]

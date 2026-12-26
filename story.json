@@ -1,26 +1,26 @@
 {
   "id": "dubai-bedroom-rent-gap",
-  "title": "Dubai’s bedroom rent gaps",
-  "edition": "1.0.0",
+  "title": "How much does an extra bedroom cost in Dubai?",
+  "edition": "1.1.0",
   "coverage": "Dec 2023 – Nov 2026",
   "author": "Taza",
   "author_url": "https://taza.ae/",
   "source_url": "https://github.com/taza-ae/dubai-bedroom-rent-gap",
-  "credit": "Taza (https://taza.ae), Dubai’s bedroom rent gaps, v1.0.0. Source data: Dubai Land Department · new Ejari flat leases.",
+  "credit": "Taza (https://taza.ae), How much does an extra bedroom cost in Dubai?. Source data: Dubai Land Department · new Ejari flat leases. https://doi.org/10.5281/zenodo.25669027",
   "provider": "Dubai Land Department · new Ejari flat leases",
   "license": "CC BY 4.0",
-  "terms": "https://github.com/taza-ae/dubai-bedroom-rent-gap/blob/v1.0.0/NOTICE.md",
+  "terms": "https://github.com/taza-ae/dubai-bedroom-rent-gap/blob/main/NOTICE.md",
   "summary": "The gap between two and three bedrooms was AED 58,000 a year in Dubai’s latest new leases. That is more than twice the AED 25,000 gap between one and two bedrooms.",
   "context": "The three-bedroom median reached AED 148,000 against AED 90,000 for two bedrooms in the year to November 2026. The middle halves of those two distributions still overlapped by AED 20,000. Two years earlier the median gap was AED 50,000 and the overlap was AED 27,692.",
   "limitations": "Different locations, layouts and building ages enter each group. The difference compares citywide medians. A move within one building could cost a different amount.",
   "method": "For each December–November window, take all six pairs of sizes among studios through three-bedroom flats. Subtract the smaller home’s median annual rent from the larger home’s median. Divide by 12 for a monthly budget equivalent and by the smaller median for the premium. Intersect the two 25th–75th percentile intervals and report their common width, floored at zero. The comparison covers new leases only. Do not sum the repeated contract counts across pairs.",
   "summary_ar": "بلغ الفرق بين وسيطَي الإيجار السنوي لشقق الغرفتين والثلاث غرف ٥٨ ألف درهم في العقود الجديدة خلال السنة المنتهية في نوفمبر ٢٠٢٦.",
   "rows": 18,
-  "csv": "https://raw.githubusercontent.com/taza-ae/dubai-bedroom-rent-gap/v1.0.0/data.csv",
-  "json": "https://raw.githubusercontent.com/taza-ae/dubai-bedroom-rent-gap/v1.0.0/records.json",
-  "schema": "https://raw.githubusercontent.com/taza-ae/dubai-bedroom-rent-gap/v1.0.0/datapackage.json",
-  "chart": "https://raw.githubusercontent.com/taza-ae/dubai-bedroom-rent-gap/v1.0.0/chart.png",
-  "svg": "https://raw.githubusercontent.com/taza-ae/dubai-bedroom-rent-gap/v1.0.0/chart.svg",
+  "csv": "https://raw.githubusercontent.com/taza-ae/dubai-bedroom-rent-gap/main/data.csv",
+  "json": "https://raw.githubusercontent.com/taza-ae/dubai-bedroom-rent-gap/main/records.json",
+  "schema": "https://raw.githubusercontent.com/taza-ae/dubai-bedroom-rent-gap/main/datapackage.json",
+  "chart": "https://raw.githubusercontent.com/taza-ae/dubai-bedroom-rent-gap/main/chart.png",
+  "svg": "https://raw.githubusercontent.com/taza-ae/dubai-bedroom-rent-gap/main/chart.svg",
   "embed": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-bedroom-rent-gap/embed.html",
   "html": "<iframe src=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-bedroom-rent-gap/embed.html\" title=\"Dubai’s bedroom rent gaps\" width=\"100%\" height=\"680\" style=\"border:0\" loading=\"lazy\"></iframe>",
   "inputs": [
@@ -31,5 +31,65 @@
       "url": "https://raw.githubusercontent.com/taza-ae/dubai-rent-and-salary/bd36de02a71ef9071b0d245d818328623277f1db/data/by_year.csv",
       "sha256": "6e5a3f3f2d38847341f6512c6b7babee2ff11a1f84bb942a034f9d04d2ca8fe7"
     }
-  ]
+  ],
+  "headline": "A studio to a two-bedroom flat spanned AED 46,000 in median annual rent. The next step alone was AED 58,000.",
+  "doi": "https://doi.org/10.5281/zenodo.25669027",
+  "interactive": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-bedroom-rent-gap/explore.html",
+  "notebook": "https://github.com/taza-ae/dubai-bedroom-rent-gap/blob/main/study.ipynb",
+  "supplementary_tables": [
+    {
+      "name": "bands",
+      "path": "analysis/bands.csv",
+      "rows": 18,
+      "columns": [
+        "end_year",
+        "smaller",
+        "larger",
+        "overlap_low_aed",
+        "overlap_high_aed",
+        "overlap_width_aed",
+        "separation_aed",
+        "median_gap_aed"
+      ],
+      "sha256": "66235bf635bf57724778a9959ba49f0cf222850fb348a2faedd89aceed959494",
+      "url": "https://raw.githubusercontent.com/taza-ae/dubai-bedroom-rent-gap/main/analysis/bands.csv"
+    },
+    {
+      "name": "percentiles",
+      "path": "analysis/percentiles.csv",
+      "rows": 19,
+      "columns": [
+        "percentile",
+        "studio_aed",
+        "1br_aed",
+        "2br_aed",
+        "3br_aed",
+        "studio_to_1br_aed",
+        "studio_to_2br_aed",
+        "studio_to_3br_aed",
+        "1br_to_2br_aed",
+        "1br_to_3br_aed",
+        "2br_to_3br_aed"
+      ],
+      "sha256": "4a0652a72d04662bc82821c33b80e090b283aa1c3d3ffe1f5da28b7af71da760",
+      "url": "https://raw.githubusercontent.com/taza-ae/dubai-bedroom-rent-gap/main/analysis/percentiles.csv"
+    },
+    {
+      "name": "sensitivity",
+      "path": "analysis/sensitivity.csv",
+      "rows": 8,
+      "columns": [
+        "selection",
+        "lease_lines",
+        "studio_to_1br_aed",
+        "1br_to_2br_aed",
+        "2br_to_3br_aed",
+        "last_step_multiple",
+        "final_step_minus_first_two_aed"
+      ],
+      "sha256": "7aa86154da2fbc53f080cc68a320753fd8e154593f9f2d5067814c7984f13fb9",
+      "url": "https://raw.githubusercontent.com/taza-ae/dubai-bedroom-rent-gap/main/analysis/sensitivity.csv"
+    }
+  ],
+  "huggingface": "https://huggingface.co/datasets/taza-ae/dubai-bedroom-rent-gap"
 }

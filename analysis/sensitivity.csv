@@ -1,0 +1,9 @@
+selection,lease_lines,studio_to_1br_aed,1br_to_2br_aed,2br_to_3br_aed,last_step_multiple,final_step_minus_first_two_aed
+base,223035,21000,25000,58000,2.32,12000
+not_virtual_units,218123,21000,27000,58000,2.1481,10000
+person_tenants,153980,21615,24385,54800,2.2473,8800
+yearly_length,203972,21000,25000,59000,2.36,13000
+typical_floor_area,196359,20500,29500,55000,1.8644,5000
+contract_id_once,222914,21000,25000,58000,2.32,12000
+first_half,94712,20000,25000,51319,2.0528,6319
+second_half,128323,22000,27000,58000,2.1481,9000

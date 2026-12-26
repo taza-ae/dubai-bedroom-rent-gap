@@ -1,0 +1,9 @@
+# Comparing the bedroom categories
+
+From the repository root run `python3 analysis/reproduce.py --check` with Python 3.9 or later. Remove `--check` to regenerate. Supply `--inputs /path/to/parent` to read the three pinned CSVs from a local `dubai-rent-and-salary/data/` under that parent. [Input manifest](inputs.json) gives the public URLs and SHA-256 digests. The root [data.csv](../data.csv) provides all six pairs per year. Run the root build check separately to verify that table.
+
+* [percentiles.csv](percentiles.csv) gives 19 ranks for December 2025 through November 2026. Each size field is annual AED. Each `a_to_b_aed` is rent for b less rent for a at that rank. Taza’s input uses linear interpolation between adjacent ranks. The plot stops at the 10th and 90th percentiles to avoid treating sparse tails as budget guidance.
+* [bands.csv](bands.csv) gives the intersection of the central halves for every pair and year ending in November. Take the larger lower quartile and the smaller upper quartile. If reversed, leave the endpoints empty, set width to zero and report their distance as separation. The script checks all 18 widths and median gaps against the main table.
+* [sensitivity.csv](sensitivity.csv) keeps all six definitions classified as reasonable and both half periods. All steps subtract reported annual medians. The multiple divides the third step by the second. The last field subtracts the sum of steps one and two from step three. `lease_lines` adds the four size counts once per selection. Excluded variants mix renewals into the question or change how contract amounts are read.
+
+Source of the records is Dubai Land Department, Ejari. Calculations use [Taza’s public rent tables](https://github.com/taza-ae/dubai-rent-and-salary/tree/bd36de02a71ef9071b0d245d818328623277f1db/data). See [terms](../NOTICE.md).

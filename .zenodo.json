@@ -1,0 +1,32 @@
+{
+  "title": "How much does an extra bedroom cost in Dubai?",
+  "description": "<p><strong>A studio to a two-bedroom flat spanned AED 46,000 in median annual rent. The next step alone was AED 58,000.</strong></p><p>The gap between two and three bedrooms was AED 58,000 a year in Dubai’s latest new leases. That is more than twice the AED 25,000 gap between one and two bedrooms. The three-bedroom median reached AED 148,000 against AED 90,000 for two bedrooms in the year to November 2026. The middle halves of those two distributions still overlapped by AED 20,000. Two years earlier the median gap was AED 50,000 and the overlap was AED 27,692.</p><p>For each December–November window, take all six pairs of sizes among studios through three-bedroom flats. Subtract the smaller home’s median annual rent from the larger home’s median. Divide by 12 for a monthly budget equivalent and by the smaller median for the premium. Intersect the two 25th–75th percentile intervals and report their common width, floored at zero. The comparison covers new leases only. Do not sum the repeated contract counts across pairs.</p><p>Different locations, layouts and building ages enter each group. The difference compares citywide medians. A move within one building could cost a different amount.</p><p>This edition includes 18 core rows, 3 supplementary tables, an interactive calculator, printable graphics and a reproducible notebook.</p><p><a href=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-bedroom-rent-gap/explore.html\">Explore the results</a> · <a href=\"https://huggingface.co/datasets/taza-ae/dubai-bedroom-rent-gap\">Browse the tables</a> · <a href=\"https://github.com/taza-ae/dubai-bedroom-rent-gap\">Full research and method</a></p><p>By <a href=\"https://taza.ae/\">Taza</a>. Source: Dubai Land Department · new Ejari flat leases. Code: MIT. Data: CC BY 4.0. See NOTICE.md for each source and reuse terms.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "upload_type": "software",
+  "license": "mit",
+  "keywords": [
+    "Dubai",
+    "Ejari",
+    "rent",
+    "bedrooms",
+    "housing",
+    "open data",
+    "data journalism"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/taza-ae/dubai-bedroom-rent-gap",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-bedroom-rent-gap/explore.html",
+      "relation": "isSupplementedBy"
+    }
+  ]
+}

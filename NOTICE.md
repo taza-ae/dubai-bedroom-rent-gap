@@ -8,6 +8,6 @@ The analysis, charts, illustrations and text by [Taza](https://taza.ae/) are ava
 
 Suggested credit
 
-> Taza (https://taza.ae), Dubai’s bedroom rent gaps, v1.0.0. Source data: Dubai Land Department · new Ejari flat leases.
+> Taza (https://taza.ae), How much does an extra bedroom cost in Dubai?, v1.1.0. Source data: Dubai Land Department · new Ejari flat leases.
 
-The input URLs and checksums are in [sources.json](sources.json). The transformations are described in the [method](README.md#method) and implemented in [build.py](build.py).
+The input URLs and checksums are in [sources.json](sources.json). The transformations are described in the [method](METHOD.md) and implemented in [build.py](build.py).

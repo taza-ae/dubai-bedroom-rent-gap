@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 520" width="1060" height="520" role="img" aria-labelledby="title desc">
+<title id="title">Where two and three bedrooms overlap</title><desc id="desc">Middle 50% of new leases, AED thousands per year  /  Dots show medians</desc>
+<rect width="100%" height="100%" fill="#fbfaf6"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="38.00" y="45.00" text-anchor="start" font-size="18" font-weight="700" fill="#00766a">TAZA     /     DUBAI     +     RENT RANGES</text>
+<text x="38.00" y="98.00" text-anchor="start" font-size="37" font-weight="700" fill="#132d38">Where two and three bedrooms overlap</text>
+<text x="38.00" y="138.00" text-anchor="start" font-size="21" font-weight="400" fill="#49616c">Middle 50% of new leases, AED thousands per year  /  Dots show medians</text>
+<path d="M232.00 174.00 L232.00 389.00" stroke="#d5dfdf" stroke-width="1" fill="none"/>
+<text x="232.00" y="420.00" text-anchor="middle" font-size="19" font-weight="400" fill="#49616c">50</text>
+<path d="M425.00 174.00 L425.00 389.00" stroke="#d5dfdf" stroke-width="1" fill="none"/>
+<text x="425.00" y="420.00" text-anchor="middle" font-size="19" font-weight="400" fill="#49616c">100</text>
+<path d="M618.00 174.00 L618.00 389.00" stroke="#d5dfdf" stroke-width="1" fill="none"/>
+<text x="618.00" y="420.00" text-anchor="middle" font-size="19" font-weight="400" fill="#49616c">150</text>
+<path d="M811.00 174.00 L811.00 389.00" stroke="#d5dfdf" stroke-width="1" fill="none"/>
+<text x="811.00" y="420.00" text-anchor="middle" font-size="19" font-weight="400" fill="#49616c">200</text>
+<path d="M1004.00 174.00 L1004.00 389.00" stroke="#d5dfdf" stroke-width="1" fill="none"/>
+<text x="1004.00" y="420.00" text-anchor="middle" font-size="19" font-weight="400" fill="#49616c">250</text>
+<text x="38.00" y="237.00" text-anchor="start" font-size="22" font-weight="700" fill="#132d38">2 bedrooms</text>
+<text x="309.20" y="208.00" text-anchor="middle" font-size="21" font-weight="700" fill="#00766a">70</text>
+<text x="386.40" y="208.00" text-anchor="middle" font-size="21" font-weight="700" fill="#00766a">90</text>
+<text x="540.80" y="208.00" text-anchor="middle" font-size="21" font-weight="700" fill="#00766a">130</text>
+<path d="M309.20 230.00 L540.80 230.00" stroke="#00766a" stroke-width="10" fill="none"/>
+<circle cx="386.40" cy="230.00" r="12" fill="#00766a"/>
+<text x="38.00" y="350.00" text-anchor="start" font-size="22" font-weight="700" fill="#132d38">3 bedrooms</text>
+<text x="463.60" y="321.00" text-anchor="middle" font-size="21" font-weight="700" fill="#b44a24">110</text>
+<text x="610.28" y="321.00" text-anchor="middle" font-size="21" font-weight="700" fill="#b44a24">148</text>
+<text x="888.20" y="321.00" text-anchor="middle" font-size="21" font-weight="700" fill="#b44a24">220</text>
+<path d="M463.60 343.00 L888.20 343.00" stroke="#b44a24" stroke-width="10" fill="none"/>
+<circle cx="610.28" cy="343.00" r="12" fill="#b44a24"/>
+<path d="M463.60 236.00 L463.60 295.00" stroke="#49616c" stroke-width="2" fill="none"/>
+<path d="M540.80 236.00 L540.80 295.00" stroke="#49616c" stroke-width="2" fill="none"/>
+<path d="M38.00 454.00 L1022.00 454.00" stroke="#d5dfdf" stroke-width="1" fill="none"/>
+<text x="38.00" y="494.00" text-anchor="start" font-size="17" font-weight="400" fill="#49616c">Taza  /  Dubai Land Department, Ejari   •   December 2025 to November 2026   •   Citywide distributions</text>
+</g></svg>

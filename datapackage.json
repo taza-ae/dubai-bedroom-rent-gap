@@ -1,0 +1,145 @@
+{
+  "name": "dubai-bedroom-rent-gap",
+  "title": "Dubai’s bedroom rent gaps",
+  "description": "The gap between two and three bedrooms was AED 58,000 a year in Dubai’s latest new leases. That is more than twice the AED 25,000 gap between one and two bedrooms.",
+  "version": "1.0.0",
+  "homepage": "https://github.com/taza-ae/dubai-bedroom-rent-gap",
+  "keywords": [
+    "Dubai",
+    "Ejari",
+    "rent",
+    "bedrooms",
+    "housing"
+  ],
+  "contributors": [
+    {
+      "title": "Taza",
+      "path": "https://taza.ae/",
+      "role": "author"
+    }
+  ],
+  "sources": [
+    {
+      "title": "dubai-rent-and-salary",
+      "path": "https://raw.githubusercontent.com/taza-ae/dubai-rent-and-salary/bd36de02a71ef9071b0d245d818328623277f1db/data/by_year.csv"
+    }
+  ],
+  "resources": [
+    {
+      "name": "dubai-bedroom-rent-gap",
+      "path": "data.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "licenses": [
+        {
+          "title": "CC BY 4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "hash": "sha256:3e7793d25a6622f06e9478e62c31496e736209ada5ed35bc309337e2072e4475",
+      "schema": {
+        "fields": [
+          {
+            "name": "start",
+            "type": "string",
+            "description": "Window opens",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "end",
+            "type": "string",
+            "description": "Window closes",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "smaller",
+            "type": "string",
+            "description": "Smaller flat type",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "larger",
+            "type": "string",
+            "description": "Larger flat type",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "n_small",
+            "type": "integer",
+            "description": "New leases for smaller type",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "n_large",
+            "type": "integer",
+            "description": "New leases for larger type",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "small_aed",
+            "type": "integer",
+            "description": "Smaller median annual rent, AED",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "large_aed",
+            "type": "integer",
+            "description": "Larger median annual rent, AED",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "difference_aed",
+            "type": "integer",
+            "description": "Larger less smaller, AED per year",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "monthly_equivalent_aed",
+            "type": "number",
+            "description": "Gap divided by 12, AED",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "premium_pct",
+            "type": "number",
+            "description": "Gap as % of smaller median",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "middle_half_overlap_aed",
+            "type": "integer",
+            "description": "Width of shared interquartile interval, AED per year",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ]
+}

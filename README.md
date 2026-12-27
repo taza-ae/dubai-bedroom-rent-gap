@@ -1,8 +1,8 @@
-<p align="center"><a href="https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-bedroom-rent-gap&utm_content=cover"><img src="cover.jpg" alt="A studio to a two-bedroom flat spanned AED 46,000 in median annual rent. The next step alone was AED 58,000." width="100%"></a></p>
+<p align="center"><a href="https://taza.ae/research/studies/dubai-bedroom-rent-gap/?utm_source=github&utm_medium=referral&utm_campaign=dubai-bedroom-rent-gap&utm_content=cover"><img src="cover.jpg" alt="A studio to a two-bedroom flat spanned AED 46,000 in median annual rent. The next step alone was AED 58,000." width="100%"></a></p>
 
 # How much does an extra bedroom cost in Dubai?
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669027.svg)](https://doi.org/10.5281/zenodo.25669027) &nbsp; **Dec 2023 – Nov 2026** · [Taza Research](https://taza.ae/open-data/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669027.svg)](https://doi.org/10.5281/zenodo.25669027) &nbsp; **Dec 2023 – Nov 2026** · [Read the study on Taza](https://taza.ae/research/studies/dubai-bedroom-rent-gap/) · [Research library](https://taza.ae/research/studies/)
 
 **[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-bedroom-rent-gap/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-bedroom-rent-gap) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 

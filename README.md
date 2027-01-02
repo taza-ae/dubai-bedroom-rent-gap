@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669027.svg)](https://doi.org/10.5281/zenodo.25669027) &nbsp; **Dec 2023 – Nov 2026** · [Read the study on Taza](https://taza.ae/research/studies/dubai-bedroom-rent-gap/) · [Research library](https://taza.ae/research/studies/)
 
-**[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-bedroom-rent-gap/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-bedroom-rent-gap) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
+**[Try the interactive comparison](https://taza.ae/research/desk/dubai-bedroom-rent-gap/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-bedroom-rent-gap) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
 **In Dubai, the gap from a two-bedroom flat to a three-bedroom flat was wider than the entire gap from a studio to a two-bedroom.** The first difference came to AED 58,000 a year and the second to AED 46,000. That ordering survived all eight ways we checked the latest leases, including keeping only individual tenants and splitting the year in half.
 
@@ -149,12 +149,13 @@ Taza’s published analysis and artwork use [CC BY 4.0](https://creativecommons.
 
 Suggested source line
 
-> [Taza](https://taza.ae/), [How much does an extra bedroom cost in Dubai?](https://doi.org/10.5281/zenodo.25669027), Dec 2023 – Nov 2026. Data from Dubai Land Department · new Ejari flat leases.
+> [Taza Research (taza.ae)](https://taza.ae/research/studies/dubai-bedroom-rent-gap/), [How much does an extra bedroom cost in Dubai?](https://doi.org/10.5281/zenodo.25669027), Dec 2023 – Nov 2026. Data from Dubai Land Department · new Ejari flat leases.
 
 To embed the graphic with a source link, paste this into your page or host [the HTML file](embed.html).
 
 ```html
-<iframe src="https://taza-ae-dubai-data-desk.static.hf.space/dubai-bedroom-rent-gap/embed.html" title="Dubai’s bedroom rent gaps" width="100%" height="680" style="border:0" loading="lazy"></iframe>
+<iframe src="https://taza.ae/research/desk/dubai-bedroom-rent-gap/embed.html" title="Dubai’s bedroom rent gaps" width="100%" height="680" style="border:0" loading="lazy" referrerpolicy="no-referrer"></iframe>
+<p>Source · <a href="https://taza.ae/research/studies/dubai-bedroom-rent-gap/">Taza Research (taza.ae)</a> · How much does an extra bedroom cost in Dubai?<br>Data from Dubai Land Department · new Ejari flat leases.</p>
 ```
 
 ## For data users
@@ -168,7 +169,8 @@ from urllib.request import urlopen
 study = json.load(urlopen("https://raw.githubusercontent.com/taza-ae/dubai-bedroom-rent-gap/main/story.json"))
 rows = json.load(urlopen(study["json"]))
 assert len(rows) == study["rows"]
-print(study["credit"], study["limitations"], rows[0])
+print(study["credit"], "https://taza.ae/research/studies/dubai-bedroom-rent-gap/")
+print(study["limitations"], rows[0])
 ```
 
 ## About Taza
